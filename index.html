@@ -5,33 +5,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mohammed Mansur Basha S. | Portfolio</title>
+    <title>Mohammed Mansur Basha S | Engineering Portfolio</title>
+
+    <meta name="description"
+        content="Portfolio of Mohammed Mansur Basha S, Electronics and Communication Engineering student interested in VLSI, embedded systems, software development and AI.">
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
 
     <!-- NAVIGATION -->
 
-    <header>
-        <nav class="navbar">
+    <header class="header">
 
-            <a href="#home" class="logo">
-                MANSUR<span>.</span>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">MANSUR</a>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </div>
+
+            <a href="#contact" class="nav-button">
+                Let's Connect <i class="fas fa-arrow-up-right-from-square"></i>
             </a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <a href="#contact" class="nav-button">Let's Connect</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                <i class="fas fa-bars"></i>
+            </button>
 
         </nav>
+
     </header>
 
 
@@ -39,68 +61,236 @@
 
     <section class="hero" id="home">
 
-        <div class="hero-content">
+        <div class="container hero-container">
 
-            <div class="availability animate-item">
-                <span class="status-dot"></span>
-                OPEN TO INTERNSHIP OPPORTUNITIES
-            </div>
+            <div class="hero-content">
 
-            <p class="internship-fields animate-item">
-                Software Development
-                <span>|</span>
-                Artificial Intelligence
-                <span>|</span>
-                Embedded Systems
-            </p>
+                <div class="availability animate-item">
 
-            <p class="welcome-text animate-item">
-                ELECTRONICS & COMMUNICATION ENGINEERING
-            </p>
+                    <span class="status-dot"></span>
 
-            <h1 class="animate-item">
-                Hi, I'm
-                <span class="name">Mohammed Mansur Basha S.</span>
-            </h1>
+                    OPEN TO INTERNSHIP OPPORTUNITIES
 
-            <div class="hero-description">
+                </div>
 
-                <p class="animate-item">
+                <p class="internship-fields animate-item">
+                    Software Development <span>/</span>
+                    Artificial Intelligence <span>/</span>
+                    Embedded Systems
+                </p>
+
+                <p class="hero-label animate-item">
+                    ELECTRONICS & COMMUNICATION ENGINEERING
+                </p>
+
+                <p class="greeting animate-item">
+                    Hi, I'm
+                </p>
+
+                <h1 class="hero-title animate-item">
+                    Mohammed Mansur
+                    <span>Basha S</span>
+                </h1>
+
+                <h2 class="hero-subtitle animate-item">
+                    Engineering Student | Technology Enthusiast
+                </h2>
+
+                <p class="hero-description animate-item">
                     Second-year Electronics and Communication Engineering
                     student at Madras Institute of Technology, Anna University.
+                    Passionate about VLSI design, embedded systems, digital
+                    technologies and the intersection of hardware and software.
+                    Driven by curiosity, innovation and a desire to solve
+                    real-world engineering challenges.
                 </p>
 
-                <p class="animate-item">
-                    With a strong interest in VLSI design, embedded systems,
-                    and semiconductor technology.
-                </p>
+                <div class="hero-buttons animate-item">
 
-                <p class="animate-item">
-                    Enthusiastic about exploring the intersection of
-                    hardware and software.
-                </p>
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Projects
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
 
-                <p class="animate-item">
-                    Driven by curiosity, innovation, and a passion for
-                    solving real-world challenges.
-                </p>
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
 
-                <p class="animate-item">
-                    Aspiring to contribute to the advancement of technology
-                    through engineering and innovation.
+                </div>
+
+                <div class="social-links animate-item">
+
+                    <a href="https://github.com/" target="_blank"
+                        aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank"
+                        aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="mailto:your-email@example.com"
+                        aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual animate-item">
+
+                <div class="visual-card">
+
+                    <div class="visual-top">
+                        <span class="visual-dot"></span>
+                        <span>ENGINEERING / TECHNOLOGY</span>
+                    </div>
+
+                    <div class="circuit-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+
+                    <h3>Building Ideas Into Reality</h3>
+
+                    <p>
+                        Exploring technology through engineering,
+                        experimentation and innovation.
+                    </p>
+
+                    <div class="visual-tags">
+                        <span>VLSI</span>
+                        <span>EMBEDDED</span>
+                        <span>AI</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-icon icon-one">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <div class="floating-icon icon-two">
+                    <i class="fas fa-microchip"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-bottom-line"></div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="section about-section" id="about">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <p class="section-label">GET TO KNOW ME</p>
+
+                <h2>About <span>Me</span></h2>
+
+                <p class="section-description">
+                    My approach to engineering, learning and innovation.
                 </p>
 
             </div>
 
-            <div class="hero-buttons animate-item">
 
-                <a href="#projects" class="primary-button">
-                    Explore My Projects
-                </a>
+            <div class="about-intro reveal">
 
-                <a href="#contact" class="secondary-button">
-                    Contact Me
-                </a>
+                <div class="about-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+
+                <p>
+                    Engineering is about transforming concepts into useful
+                    products and meaningful solutions. I am committed to
+                    continuously expanding my knowledge, exploring emerging
+                    technologies and discovering new possibilities through
+                    engineering.
+                </p>
+
+            </div>
+
+
+            <div class="about-grid">
+
+                <div class="about-card reveal">
+
+                    <div class="about-card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+
+                    <h3>Engineering Mindset</h3>
+
+                    <p>
+                        I enjoy analysing problems and developing innovative
+                        approaches to overcome challenges. I believe
+                        engineering is not just about understanding concepts,
+                        but about applying them to create useful solutions.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card reveal">
+
+                    <div class="about-card-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+
+                    <h3>Learning by Doing</h3>
+
+                    <p>
+                        Practical experience plays an important role in my
+                        development. I value experimentation, hands-on
+                        learning and the lessons gained from both successful
+                        and unsuccessful experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card reveal">
+
+                    <div class="about-card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+
+                    <h3>Exploration & Collaboration</h3>
+
+                    <p>
+                        Beyond academics, I enjoy exploring unfamiliar
+                        technologies, working with people and accepting
+                        challenges that broaden my knowledge and experience.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card reveal">
+
+                    <div class="about-card-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+
+                    <h3>Future Vision</h3>
+
+                    <p>
+                        With a keen interest in technological developments,
+                        I aspire to contribute to innovative engineering
+                        products that solve real-world problems and help me
+                        grow into a competent engineer.
+                    </p>
+
+                </div>
 
             </div>
 
@@ -109,54 +299,471 @@
     </section>
 
 
-    <!-- ABOUT -->
+    <!-- SKILLS SECTION -->
 
-    <section id="about" class="content-section reveal">
+    <section class="section skills-section" id="skills">
 
-        <h2>About Me</h2>
+        <div class="container">
 
-        <p>More about my academic background and interests coming soon.</p>
+            <div class="section-heading reveal">
+
+                <p class="section-label">MY TECHNICAL EXPERTISE</p>
+
+                <h2>Technical <span>Skills</span></h2>
+
+                <p class="section-description">
+                    Technologies and tools I am learning and exploring.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+
+                <!-- PROGRAMMING -->
+
+                <div class="skill-card reveal">
+
+                    <div class="skill-heading">
+
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+
+                        <div>
+                            <h3>Programming</h3>
+                            <p>Programming Languages & Web</p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+
+                        <span>C</span>
+                        <span>C++</span>
+                        <span>Python</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AI AND DATA -->
+
+                <div class="skill-card reveal">
+
+                    <div class="skill-heading">
+
+                        <div class="skill-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+
+                        <div>
+                            <h3>AI & Data</h3>
+                            <p>Artificial Intelligence & Analytics</p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+
+                        <span>Artificial Intelligence</span>
+                        <span>Machine Learning</span>
+                        <span>Data Analysis</span>
+                        <span>Python for Data Processing</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ELECTRONICS -->
+
+                <div class="skill-card reveal">
+
+                    <div class="skill-heading">
+
+                        <div class="skill-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+
+                        <div>
+                            <h3>Electronics & Hardware</h3>
+                            <p>Core Engineering Technologies</p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+
+                        <span>VLSI Fundamentals</span>
+                        <span>Embedded Systems</span>
+                        <span>Digital Electronics</span>
+                        <span>PCB Design</span>
+                        <span>Circuit Design</span>
+                        <span>Raspberry Pi</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TOOLS -->
+
+                <div class="skill-card reveal">
+
+                    <div class="skill-heading">
+
+                        <div class="skill-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+
+                        <div>
+                            <h3>Tools & Technologies</h3>
+                            <p>Development & Engineering Tools</p>
+                        </div>
+
+                    </div>
+
+                    <div class="skill-tags">
+
+                        <span>Git & GitHub</span>
+                        <span>MATLAB</span>
+                        <span>Linux / Ubuntu</span>
+                        <span>Visual Studio Code</span>
+                        <span>ROS 2</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </section>
 
 
-    <!-- SKILLS -->
+    <!-- PROJECTS SECTION -->
 
-    <section id="skills" class="content-section reveal">
+    <section class="section projects-section" id="projects">
 
-        <h2>Technical Skills</h2>
+        <div class="container">
 
-        <p>My technical skills and tools will be showcased here.</p>
+            <div class="section-heading reveal">
+
+                <p class="section-label">WHAT I'VE BUILT</p>
+
+                <h2>Featured <span>Projects</span></h2>
+
+                <p class="section-description">
+                    Practical engineering projects developed through
+                    experimentation and hands-on learning.
+                </p>
+
+            </div>
+
+
+            <div class="projects-grid">
+
+
+                <!-- PROJECT 1 -->
+
+                <article class="project-card reveal">
+
+                    <div class="project-number">01</div>
+
+                    <div class="project-icon">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+
+                    <p class="project-category">
+                        ELECTRONICS / PROTECTION SYSTEM
+                    </p>
+
+                    <h3>Temperature-Controlled Overheat Protection System</h3>
+
+                    <p class="project-summary">
+                        A temperature sensing and protection system designed
+                        to detect excessive heat and automatically activate
+                        cooling and an alarm.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Thermistor</span>
+                        <span>Temperature Sensing</span>
+                        <span>Electronics</span>
+                    </div>
+
+                    <button class="project-button" data-project="0">
+
+                        View Project Details
+                        <i class="fas fa-arrow-right"></i>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+
+                <article class="project-card reveal">
+
+                    <div class="project-number">02</div>
+
+                    <div class="project-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+
+                    <p class="project-category">
+                        ANALOG ELECTRONICS / SIGNAL GENERATION
+                    </p>
+
+                    <h3>1 MHz Function Generator</h3>
+
+                    <p class="project-summary">
+                        An electronic signal-generating circuit designed
+                        to produce a 1 MHz signal for studying oscillator
+                        operation and signal characteristics.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Oscillators</span>
+                        <span>Signal Generation</span>
+                        <span>Electronics</span>
+                    </div>
+
+                    <button class="project-button" data-project="1">
+
+                        View Project Details
+                        <i class="fas fa-arrow-right"></i>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+
+                <article class="project-card reveal">
+
+                    <div class="project-number">03</div>
+
+                    <div class="project-icon">
+                        <i class="fas fa-broadcast-tower"></i>
+                    </div>
+
+                    <p class="project-category">
+                        COMMUNICATION SYSTEMS
+                    </p>
+
+                    <h3>Amplitude Modulation (AM) Circuit</h3>
+
+                    <p class="project-summary">
+                        An amplitude modulation circuit developed to
+                        understand analogue communication and the process
+                        of transmitting information using a carrier signal.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>AM Modulation</span>
+                        <span>Carrier Signal</span>
+                        <span>Analog Communication</span>
+                    </div>
+
+                    <button class="project-button" data-project="2">
+
+                        View Project Details
+                        <i class="fas fa-arrow-right"></i>
+
+                    </button>
+
+                </article>
+
+
+                <!-- PROJECT 4 -->
+
+                <article class="project-card reveal">
+
+                    <div class="project-number">04</div>
+
+                    <div class="project-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+
+                    <p class="project-category">
+                        ANALOG ELECTRONICS / SENSOR SYSTEM
+                    </p>
+
+                    <h3>Light Sensing Using a Darlington Pair</h3>
+
+                    <p class="project-summary">
+                        A light sensing circuit designed to detect changes
+                        in ambient light using the amplification capability
+                        of a Darlington transistor pair.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Darlington Pair</span>
+                        <span>Light Sensing</span>
+                        <span>Transistors</span>
+                    </div>
+
+                    <button class="project-button" data-project="3">
+
+                        View Project Details
+                        <i class="fas fa-arrow-right"></i>
+
+                    </button>
+
+                </article>
+
+
+            </div>
+
+        </div>
 
     </section>
 
 
-    <!-- PROJECTS -->
+    <!-- PROJECT DETAILS MODAL -->
 
-    <section id="projects" class="content-section reveal">
+    <div class="modal-overlay" id="projectModal">
 
-        <h2>My Projects</h2>
+        <div class="modal-content">
 
-        <p>Explore my engineering and development projects here.</p>
+            <button class="modal-close" id="modalClose"
+                aria-label="Close project details">
+
+                <i class="fas fa-times"></i>
+
+            </button>
+
+            <div id="modalBody"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- EDUCATION SECTION -->
+
+    <section class="section education-section" id="education">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+
+                <p class="section-label">ACADEMIC BACKGROUND</p>
+
+                <h2>My <span>Education</span></h2>
+
+                <p class="section-description">
+                    My academic journey in engineering.
+                </p>
+
+            </div>
+
+
+            <div class="education-card reveal">
+
+                <div class="education-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+
+                <div class="education-content">
+
+                    <p class="education-date">2025 – 2029</p>
+
+                    <h3>B.E. Electronics and Communication Engineering</h3>
+
+                    <h4>Madras Institute of Technology</h4>
+
+                    <p>
+                        Anna University, Chennai
+                    </p>
+
+                    <span class="education-status">
+                        Currently Pursuing
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </section>
 
 
-    <!-- CONTACT -->
+    <!-- CONTACT SECTION -->
 
-    <section id="contact" class="content-section reveal">
+    <section class="section contact-section" id="contact">
 
-        <h2>Contact Me</h2>
+        <div class="container">
 
-        <p>Let's connect and explore opportunities to work together.</p>
+            <div class="contact-box reveal">
+
+                <p class="section-label">GET IN TOUCH</p>
+
+                <h2>Let's Build Something <span>Meaningful.</span></h2>
+
+                <p>
+                    I am actively looking for opportunities to learn,
+                    collaborate and contribute to innovative projects.
+                    Feel free to connect with me.
+                </p>
+
+                <div class="contact-buttons">
+
+                    <a href="mailto:your-email@example.com"
+                        class="btn btn-primary">
+
+                        <i class="fas fa-envelope"></i>
+                        Send Me an Email
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                        target="_blank"
+                        class="btn btn-outline">
+
+                        <i class="fab fa-linkedin-in"></i>
+                        LinkedIn
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </section>
 
 
     <!-- FOOTER -->
 
-    <footer>
-        <p>© 2026 Mohammed Mansur Basha S. All Rights Reserved.</p>
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">MANSUR</a>
+
+            <p>
+                Designed & Developed by Mohammed Mansur Basha S.
+            </p>
+
+            <p class="copyright">
+                © 2026 All Rights Reserved.
+            </p>
+
+        </div>
+
     </footer>
 
 
